@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emmanuel Stesar — Incoming LL.B. Scholar, Leader & Web Developer</title>
+  <meta name="description" content="Official portfolio of Emmanuel Stesar — Incoming Bachelor of Laws (LL.B.) student at the University of Nairobi, Environmental Captain, Debate Club Treasurer, and Web Developer." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232E103E'/%3E%3Cstop offset='100%25' stop-color='%237A1C33'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Cpath d='M61 29 C65 21, 47 18, 41 28 C34 40, 48 53, 56 62 C64 71, 56 84, 38 83 C23 82, 21 67, 34 57 C47 47, 68 38, 86 31' fill='none' stroke='%23FFFFFF' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M59 30 C62 24, 49 21, 44 30 C38 40, 50 51, 57 59 C64 67, 57 79, 41 78 C28 77, 27 65, 38 56 C49 48, 67 40, 82 33' fill='none' stroke='%23F3E8EE' stroke-width='1.5' stroke-linecap='round' opacity='0.85'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            royal: {
+              950: '#1D0928',
+              900: '#2E103E',
+              800: '#3B174D',
+              700: '#512268',
+            },
+            burgundy: {
+              900: '#4F0E1D',
+              800: '#6B1426',
+              700: '#7A1C33',
+              600: '#942540',
+            },
+            alabaster: '#FAF8FB',
+            ivory: '#F5EEF3',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF8FB;
+      color: #1F1226;
+    }
+    .ribbon-glow {
+      filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.55));
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+      }
+      .hero-banner {
+        background: #2E103E !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .shadow-xl, .shadow-lg, .shadow-md, .shadow-sm {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy-700 selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#EAE2EC]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Identity with Custom Calligraphic Ribbon S Logo -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-royal-900 via-royal-800 to-burgundy-700 flex items-center justify-center shadow-sm ring-1 ring-burgundy-700/25 group-hover:scale-105 transition-transform">
+          <svg viewBox="0 0 100 100" class="w-8 h-8 ribbon-glow" aria-hidden="true">
+            <!-- Outer luminous calligraphic S strokes -->
+            <path d="M62 28 C66 20, 47 17, 40 27 C32 39, 47 52, 56 62 C65 72, 56 85, 37 84 C21 83, 19 67, 33 57 C47 46, 69 37, 88 29"
+                  fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Inner parallel ribbon strand 1 -->
+            <path d="M60 29 C63 22, 49 20, 43 29 C36 39, 49 51, 57 60 C64 68, 57 81, 40 80 C26 79, 25 66, 37 57 C49 48, 68 39, 85 31"
+                  fill="none" stroke="#F8F2F6" stroke-width="1.6" stroke-linecap="round" opacity="0.92" />
+            <!-- Inner parallel ribbon strand 2 -->
+            <path d="M58 31 C60 25, 51 23, 46 31 C40 40, 51 50, 58 58 C64 65, 58 76, 43 76 C31 75, 30 65, 41 57 C52 49, 67 41, 81 33"
+                  fill="none" stroke="#E9D8E4" stroke-width="1.15" stroke-linecap="round" opacity="0.82" />
+          </svg>
+        </div>
+        <div>
+          <span id="nav-name" class="font-serif font-bold text-lg text-royal-900 tracking-tight block leading-none">Emmanuel Stesar</span>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-burgundy-700 font-medium">LL.B. Candidate &bull; Nairobi</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-royal-800">
+        <a href="#about" class="hover:text-burgundy-700 transition-colors">Dossier</a>
+        <a href="#projects" class="hover:text-burgundy-700 transition-colors">Projects</a>
+        <a href="#experience" class="hover:text-burgundy-700 transition-colors">Experience &amp; Education</a>
+        <a href="#skills" class="hover:text-burgundy-700 transition-colors">Competencies</a>
+        <a href="#contact" class="hover:text-burgundy-700 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="flex items-center gap-2.5 no-print">
+        <button onclick="openEditModal()" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-[#DCD0DF] text-royal-900 hover:bg-ivory transition-colors">
+          Customize Links
+        </button>
+        <button onclick="window.print()" class="px-3.5 py-1.5 text-xs font-medium rounded-lg bg-burgundy-700 text-white hover:bg-burgundy-800 transition-colors shadow-sm">
+          Print / Save CV
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero-banner bg-gradient-to-br from-royal-950 via-royal-900 to-burgundy-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#FFFFFF 1px, transparent 1px); background-size: 28px 28px;"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-mono tracking-wide text-ivory">
+            <span class="w-2 h-2 rounded-full bg-rose-300 animate-pulse"></span>
+            Incoming Bachelor of Laws (LL.B.) &bull; University of Nairobi
+          </div>
+
+          <h1 id="hero-name" class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.12] text-white">
+            Emmanuel Stesar
+          </h1>
+
+          <p id="hero-tagline" class="text-lg sm:text-xl text-purple-100/90 font-light leading-relaxed max-w-2xl">
+            Aspiring legal scholar, former Environmental Captain and Debate Club Treasurer, and modern web developer building structured digital systems, transparent financial ledgers, and advocacy research.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2 no-print">
+            <a href="#projects" class="px-6 py-3 rounded-xl bg-burgundy-700 hover:bg-burgundy-600 text-white font-medium text-sm shadow-lg shadow-black/25 border border-white/10 transition-all">
+              Explore Selected Work
+            </a>
+            <a href="#contact" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium text-sm border border-white/20 backdrop-blur-sm transition-all">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Executive Dossier Card -->
+        <div id="about" class="lg:col-span-5">
+          <div class="bg-white text-royal-950 rounded-2xl p-6 sm:p-7 shadow-2xl border border-[#EAE2EC]">
+            <div class="flex items-center justify-between pb-4 border-b border-[#EAE2EC]">
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-widest text-burgundy-700 font-semibold">Executive Dossier</p>
+                <h2 class="font-serif text-xl font-bold text-royal-900 mt-0.5">Academic &amp; Leadership Profile</h2>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-ivory text-burgundy-700 font-mono text-xs font-medium border border-[#E5D6E0]">
+                Nairobi, KE
+              </span>
+            </div>
+
+            <dl class="mt-5 space-y-3.5 text-sm">
+              <div class="flex justify-between gap-4">
+                <dt class="text-royal-700/80 font-medium">Degree Track</dt>
+                <dd class="font-semibold text-royal-900 text-right">Bachelor of Laws (LL.B.), UoN</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-royal-700/80 font-medium">Alma Mater</dt>
+                <dd class="font-semibold text-royal-900 text-right">Kabianga High School</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-royal-700/80 font-medium">Leadership Roles</dt>
+                <dd class="font-semibold text-royal-900 text-right">Environmental Captain &amp; Treasurer</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-royal-700/80 font-medium">Technical Stack</dt>
+                <dd class="font-mono text-xs font-medium text-burgundy-700 text-right">Astro, TailwindCSS, HTML5, Git</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-royal-700/80 font-medium">Direct Email</dt>
+                <dd class="font-mono text-xs text-royal-900 text-right" id="dossier-email">zorostesar@gmail.com</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 pt-4 border-t border-[#EAE2EC] flex items-center justify-between text-xs">
+              <span class="text-royal-700">WhatsApp: <strong class="font-mono text-burgundy-700" id="dossier-wa">@Engineer_Stesar</strong></span>
+              <span class="text-royal-700">IG: <strong class="font-mono text-burgundy-700" id="dossier-ig">@stesarrr</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+
+    <!-- Projects Section -->
+    <section id="projects" class="space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#EAE2EC] pb-5">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-burgundy-700 font-semibold">Portfolio &amp; Initiatives</p>
+          <h2 class="font-serif text-3xl font-bold text-royal-900 mt-1">Selected Projects &amp; Stewardship</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2 no-print" id="project-filters">
+          <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-medium bg-burgundy-700 text-white transition-colors">
+            All Work
+          </button>
+          <button data-filter="web" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-royal-800 border border-[#EAE2EC] hover:bg-ivory transition-colors">
+            Web &amp; Tech
+          </button>
+          <button data-filter="governance" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-royal-800 border border-[#EAE2EC] hover:bg-ivory transition-colors">
+            Governance &amp; Finance
+          </button>
+          <button data-filter="legal" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-royal-800 border border-[#EAE2EC] hover:bg-ivory transition-colors">
+            Legal &amp; Sustainability
+          </button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <!-- Leadership & Experience -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="border-b border-[#EAE2EC] pb-4">
+          <p class="font-mono text-xs uppercase tracking-widest text-burgundy-700 font-semibold">Service &amp; Accountability</p>
+          <h2 class="font-serif text-3xl font-bold text-royal-900 mt-1">Leadership &amp; Experience</h2>
+        </div>
+
+        <div class="space-y-5">
+          <article class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm relative pl-8 before:content-[''] before:absolute before:left-0 before:top-6 before:bottom-6 before:w-1 before:rounded-r before:bg-burgundy-700">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-royal-900">Freelance Web Developer &amp; Digital Architect</h3>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-ivory text-burgundy-700 font-medium">2024 — Present</span>
+            </div>
+            <p class="text-sm font-medium text-royal-700 mt-1">Independent Practice &bull; Nairobi, Kenya</p>
+            <ul class="mt-3 space-y-2 text-sm text-royal-900/85 list-disc list-inside">
+              <li>Architects fast, accessible static websites and digital resumes using Astro, TailwindCSS, and semantic HTML5.</li>
+              <li>Deploys responsive web portfolios and structured documentation portals for students and young professionals.</li>
+            </ul>
+          </article>
+
+          <article class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm relative pl-8 before:content-[''] before:absolute before:left-0 before:top-6 before:bottom-6 before:w-1 before:rounded-r before:bg-royal-800">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-royal-900">Debate Club Treasurer</h3>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-ivory text-royal-800 font-medium">Leadership Tenure</span>
+            </div>
+            <p class="text-sm font-medium text-royal-700 mt-1">Kabianga High School</p>
+            <ul class="mt-3 space-y-2 text-sm text-royal-900/85 list-disc list-inside">
+              <li>Managed club budgets, tournament registration allocations, and transparent expenditure ledgers with zero discrepancies.</li>
+              <li>Coordinated inter-school debate logistics and authored structured policy briefs on constitutional governance.</li>
+            </ul>
+          </article>
+
+          <article class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm relative pl-8 before:content-[''] before:absolute before:left-0 before:top-6 before:bottom-6 before:w-1 before:rounded-r before:bg-burgundy-700">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-serif text-xl font-bold text-royal-900">Environmental Captain</h3>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-ivory text-burgundy-700 font-medium">Student Council</span>
+            </div>
+            <p class="text-sm font-medium text-royal-700 mt-1">Kabianga High School</p>
+            <ul class="mt-3 space-y-2 text-sm text-royal-900/85 list-disc list-inside">
+              <li>Spearheaded campus-wide tree planting, waste-reduction audits, and ecological conservation campaigns.</li>
+              <li>Supervised student environmental committees and reported sustainability metrics to school administration.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- Education & Core Competencies -->
+      <div id="skills" class="lg:col-span-5 space-y-8">
+        <!-- Education -->
+        <div class="space-y-5">
+          <div class="border-b border-[#EAE2EC] pb-4">
+            <p class="font-mono text-xs uppercase tracking-widest text-burgundy-700 font-semibold">Academic Foundation</p>
+            <h2 class="font-serif text-3xl font-bold text-royal-900 mt-1">Education</h2>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm space-y-5">
+            <div class="pb-4 border-b border-[#EAE2EC]">
+              <span class="font-mono text-xs text-burgundy-700 font-semibold">Incoming Cohort</span>
+              <h3 class="font-serif text-lg font-bold text-royal-900 mt-0.5">Bachelor of Laws (LL.B.)</h3>
+              <p class="text-sm text-royal-800 font-medium">University of Nairobi &bull; Faculty of Law (Parklands)</p>
+              <p class="text-xs text-royal-700/80 mt-1.5 leading-relaxed">
+                Focusing on Constitutional Law, Jurisprudence, Legal Research &amp; Writing, and Technology Governance.
+              </p>
+            </div>
+
+            <div>
+              <span class="font-mono text-xs text-royal-700 font-semibold">Secondary Honours</span>
+              <h3 class="font-serif text-lg font-bold text-royal-900 mt-0.5">Kenya Certificate of Secondary Education (KCSE)</h3>
+              <p class="text-sm text-royal-800 font-medium">Kabianga High School</p>
+              <p class="text-xs text-royal-700/80 mt-1.5 leading-relaxed">
+                Graduated with distinction in leadership and student governance as Environmental Captain and Debate Club Treasurer.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills Matrix -->
+        <div class="space-y-5">
+          <div class="border-b border-[#EAE2EC] pb-4">
+            <p class="font-mono text-xs uppercase tracking-widest text-burgundy-700 font-semibold">Capabilities</p>
+            <h2 class="font-serif text-2xl font-bold text-royal-900 mt-1">Skills &amp; Tools</h2>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm space-y-4">
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-royal-700 mb-2">Legal, Governance &amp; Finance</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-ivory text-royal-900 border border-[#E5D6E0]">Legal Research &amp; Advocacy</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-ivory text-royal-900 border border-[#E5D6E0]">Public Speaking &amp; Debate</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-ivory text-royal-900 border border-[#E5D6E0]">Treasury &amp; Budget Auditing</span>
+                <span class="px-3 py-1 rounded-full text-xs font-medium bg-ivory text-royal-900 border border-[#E5D6E0]">Environmental Policy</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <h4 class="font-mono text-xs uppercase tracking-wider text-royal-700 mb-2">Web Development &amp; Digital</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-royal-900 text-white">Astro</span>
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-burgundy-700 text-white">TailwindCSS</span>
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-ivory text-burgundy-700 border border-[#E5D6E0]">HTML5 / CSS3</span>
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-ivory text-burgundy-700 border border-[#E5D6E0]">JavaScript</span>
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-ivory text-burgundy-700 border border-[#E5D6E0]">Git &amp; GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white rounded-3xl p-8 sm:p-10 border border-[#EAE2EC] shadow-sm">
+      <div class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-widest text-burgundy-700 font-semibold">Correspondence &amp; Channels</p>
+        <h2 class="font-serif text-3xl font-bold text-royal-900 mt-1">Connect with Emmanuel Stesar</h2>
+        <p class="text-sm text-royal-800/80 mt-2 leading-relaxed">
+          Available for legal research collaborations, student governance initiatives, and modern web development projects.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+        <!-- Email -->
+        <div class="p-4 rounded-2xl bg-alabaster border border-[#EAE2EC] flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-burgundy-700 block">Email</span>
+            <a id="link-email" href="mailto:zorostesar@gmail.com" class="text-sm font-semibold text-royal-900 hover:text-burgundy-700 truncate block mt-0.5">
+              zorostesar@gmail.com
+            </a>
+          </div>
+          <button onclick="copyText('zorostesar@gmail.com', this)" class="no-print shrink-0 px-2.5 py-1.5 rounded-lg bg-white border border-[#DCD0DF] text-xs font-medium text-royal-900 hover:bg-ivory">
+            Copy
+          </button>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="p-4 rounded-2xl bg-alabaster border border-[#EAE2EC] flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-burgundy-700 block">WhatsApp</span>
+            <span id="text-wa" class="text-sm font-semibold text-royal-900 truncate block mt-0.5">@Engineer_Stesar</span>
+          </div>
+          <button onclick="copyText('@Engineer_Stesar', this)" class="no-print shrink-0 px-2.5 py-1.5 rounded-lg bg-white border border-[#DCD0DF] text-xs font-medium text-royal-900 hover:bg-ivory">
+            Copy
+          </button>
+        </div>
+
+        <!-- Instagram -->
+        <div class="p-4 rounded-2xl bg-alabaster border border-[#EAE2EC] flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-burgundy-700 block">Instagram</span>
+            <a id="link-ig" href="https://instagram.com/stesarrr" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-royal-900 hover:text-burgundy-700 truncate block mt-0.5">
+              @stesarrr
+            </a>
+          </div>
+          <button onclick="copyText('@stesarrr', this)" class="no-print shrink-0 px-2.5 py-1.5 rounded-lg bg-white border border-[#DCD0DF] text-xs font-medium text-royal-900 hover:bg-ivory">
+            Copy
+          </button>
+        </div>
+
+        <!-- GitHub -->
+        <div class="p-4 rounded-2xl bg-alabaster border border-[#EAE2EC] flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-burgundy-700 block">GitHub</span>
+            <a id="link-github" href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-royal-900 hover:text-burgundy-700 truncate block mt-0.5">
+              github.com/stesar
+            </a>
+          </div>
+          <span class="font-mono text-[11px] text-royal-700">Code</span>
+        </div>
+
+        <!-- LinkedIn -->
+        <div class="p-4 rounded-2xl bg-alabaster border border-[#EAE2EC] flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-burgundy-700 block">LinkedIn</span>
+            <a id="link-linkedin" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-royal-900 hover:text-burgundy-700 truncate block mt-0.5">
+              Emmanuel Stesar
+            </a>
+          </div>
+          <span class="font-mono text-[11px] text-royal-700">Profile</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-royal-950 text-purple-200/80 border-t border-royal-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <svg viewBox="0 0 100 100" class="w-6 h-6 ribbon-glow" aria-hidden="true">
+          <path d="M62 28 C66 20, 47 17, 40 27 C32 39, 47 52, 56 62 C65 72, 56 85, 37 84 C21 83, 19 67, 33 57 C47 46, 69 37, 88 29"
+                fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+        </svg>
+        <span>&copy; 2026 Emmanuel Stesar. All rights reserved.</span>
+      </div>
+      <p class="font-mono text-[11px] text-purple-200/70">University of Nairobi LL.B. Candidate &bull; Crafted with Astro &amp; Tailwind Principles</p>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-royal-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#EAE2EC] space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="font-mono text-xs uppercase tracking-wider text-burgundy-700 font-semibold">Category</span>
+          <h3 id="modal-title" class="font-serif text-2xl font-bold text-royal-900 mt-1">Project Title</h3>
+        </div>
+        <button onclick="closeProjectModal()" class="p-1.5 rounded-lg text-royal-700 hover:bg-ivory text-lg leading-none">&times;</button>
+      </div>
+      <p id="modal-description" class="text-sm text-royal-900/85 leading-relaxed"></p>
+      <div class="bg-alabaster rounded-xl p-4 border border-[#EAE2EC]">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-royal-800 font-semibold mb-2">Key Outcomes &amp; Deliverables</h4>
+        <p id="modal-impact" class="text-sm text-royal-900/85 leading-relaxed"></p>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+        <div id="modal-tools" class="flex flex-wrap gap-1.5"></div>
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-burgundy-700 text-white text-xs font-medium hover:bg-burgundy-800 transition-colors">
+          Open Project Link &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Customize Profile Links Modal -->
+  <div id="edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-royal-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-[#EAE2EC] space-y-4">
+      <div class="flex items-center justify-between border-b border-[#EAE2EC] pb-3">
+        <h3 class="font-serif text-xl font-bold text-royal-900">Customize Contact &amp; Portfolio Links</h3>
+        <button onclick="closeEditModal()" class="text-royal-700 hover:text-burgundy-700 text-xl leading-none">&times;</button>
+      </div>
+      <form id="edit-form" class="space-y-3 text-sm">
+        <div>
+          <label class="block font-medium text-royal-900 mb-1">Email Address</label>
+          <input type="email" id="input-email" class="w-full px-3 py-2 rounded-lg border border-[#DCD0DF] focus:outline-none focus:border-burgundy-700" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-royal-900 mb-1">WhatsApp Username</label>
+            <input type="text" id="input-wa" class="w-full px-3 py-2 rounded-lg border border-[#DCD0DF] focus:outline-none focus:border-burgundy-700" />
+          </div>
+          <div>
+            <label class="block font-medium text-royal-900 mb-1">Instagram Username</label>
+            <input type="text" id="input-ig" class="w-full px-3 py-2 rounded-lg border border-[#DCD0DF] focus:outline-none focus:border-burgundy-700" />
+          </div>
+        </div>
+        <div>
+          <label class="block font-medium text-royal-900 mb-1">GitHub URL</label>
+          <input type="url" id="input-github" class="w-full px-3 py-2 rounded-lg border border-[#DCD0DF] focus:outline-none focus:border-burgundy-700" />
+        </div>
+        <div>
+          <label class="block font-medium text-royal-900 mb-1">LinkedIn URL</label>
+          <input type="url" id="input-linkedin" class="w-full px-3 py-2 rounded-lg border border-[#DCD0DF] focus:outline-none focus:border-burgundy-700" />
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeEditModal()" class="px-4 py-2 rounded-lg border border-[#DCD0DF] text-royal-900 text-xs font-medium">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-burgundy-700 text-white text-xs font-medium hover:bg-burgundy-800">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const defaultProjects = [
+      {
+        id: 1,
+        title: "Stesar Personal Digital Portfolio",
+        category: "web",
+        categoryLabel: "Web Architecture",
+        summary: "A fast, responsive personal portfolio and digital CV built with modern static web architecture and deployed on Tiiny Host.",
+        impact: "Designed a clean editorial layout showcasing academic credentials, leadership tenure, and interactive case studies with zero-bloat load performance.",
+        tools: ["Astro", "TailwindCSS", "HTML5", "Tiiny Host"],
+        link: "https://tiiny.host"
+      },
+      {
+        id: 2,
+        title: "Debate Club Treasury & Audit Ledger",
+        category: "governance",
+        categoryLabel: "Financial Stewardship",
+        summary: "Structured financial tracking and transparent budget allocation system developed while serving as Debate Club Treasurer at Kabianga High School.",
+        impact: "Tracked tournament fees, travel disbursements, and club subscriptions with 100% audit accuracy across inter-school debate seasons.",
+        tools: ["Financial Governance", "Spreadsheets", "Audit Reporting"],
+        link: "#experience"
+      },
+      {
+        id: 3,
+        title: "Kabianga Environmental Stewardship Initiative",
+        category: "legal",
+        categoryLabel: "Sustainability & Policy",
+        summary: "Campus-wide ecological conservation, tree-planting schedule, and student environmental compliance framework led as Environmental Captain.",
+        impact: "Mobilized student committees to execute weekly conservation audits and sustainable waste management protocols across school grounds.",
+        tools: ["Environmental Policy", "Team Leadership", "Compliance Audits"],
+        link: "#experience"
+      },
+      {
+        id: 4,
+        title: "Legal Advocacy & Constitutional Research Compendium",
+        category: "legal",
+        categoryLabel: "Legal Scholarship",
+        summary: "Structured repository of debate briefs, constitutional case summaries, and policy arguments prepared ahead of LL.B. studies at the University of Nairobi.",
+        impact: "Synthesized Kenyan constitutional principles and persuasive oral advocacy frameworks for competitive debate and pre-law preparation.",
+        tools: ["Legal Research", "Constitutional Law", "Policy Drafting"],
+        link: "#skills"
+      }
+    ];
+
+    const state = {
+      email: localStorage.getItem('stesar_email') || 'zorostesar@gmail.com',
+      wa: localStorage.getItem('stesar_wa') || '@Engineer_Stesar',
+      ig: localStorage.getItem('stesar_ig') || '@stesarrr',
+      github: localStorage.getItem('stesar_github') || 'https://github.com',
+      linkedin: localStorage.getItem('stesar_linkedin') || 'https://linkedin.com',
+      filter: 'all'
+    };
+
+    function renderProfile() {
+      document.getElementById('dossier-email').textContent = state.email;
+      document.getElementById('dossier-wa').textContent = state.wa;
+      document.getElementById('dossier-ig').textContent = state.ig;
+
+      const emailLink = document.getElementById('link-email');
+      emailLink.textContent = state.email;
+      emailLink.href = `mailto:${state.email}`;
+
+      document.getElementById('text-wa').textContent = state.wa;
+
+      const igClean = state.ig.replace(/^@/, '');
+      const igLink = document.getElementById('link-ig');
+      igLink.textContent = state.ig.startsWith('@') ? state.ig : `@${state.ig}`;
+      igLink.href = `https://instagram.com/${igClean}`;
+
+      const ghLink = document.getElementById('link-github');
+      ghLink.href = state.github;
+      ghLink.textContent = state.github.replace(/^https?:\/\//, '');
+
+      const liLink = document.getElementById('link-linkedin');
+      liLink.href = state.linkedin;
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = state.filter === 'all'
+        ? defaultProjects
+        : defaultProjects.filter(p => p.category === state.filter);
+
+      grid.innerHTML = filtered.map(project => `
+        <article class="bg-white rounded-2xl p-6 border border-[#EAE2EC] shadow-sm hover:shadow-md hover:border-burgundy-700/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-ivory text-burgundy-700 font-semibold">
+                ${project.categoryLabel}
+              </span>
+              <a href="${project.link}" target="${project.link.startsWith('http') ? '_blank' : '_self'}" rel="noopener noreferrer" class="font-mono text-xs text-royal-800 hover:text-burgundy-700 underline underline-offset-4">
+                Link &nearr;
+              </a>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-royal-900">${project.title}</h3>
+            <p class="text-sm text-royal-900/80 mt-2 leading-relaxed">${project.summary}</p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-[#EAE2EC] flex items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">
+              ${project.tools.map(t => `<span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-alabaster text-royal-800 border border-[#EAE2EC]">${t}</span>`).join('')}
+            </div>
+            <button onclick="openProjectModal(${project.id})" class="no-print shrink-0 text-xs font-semibold text-burgundy-700 hover:text-royal-900 transition-colors">
+              Details &rarr;
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-burgundy-700', 'text-white');
+          b.classList.add('bg-white', 'text-royal-800', 'border', 'border-[#EAE2EC]');
+        });
+        btn.classList.remove('bg-white', 'text-royal-800', 'border', 'border-[#EAE2EC]');
+        btn.classList.add('bg-burgundy-700', 'text-white');
+        state.filter = btn.dataset.filter;
+        renderProjects();
+      });
+    });
+
+    function openProjectModal(id) {
+      const p = defaultProjects.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById('modal-category').textContent = p.categoryLabel;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-description').textContent = p.summary;
+      document.getElementById('modal-impact').textContent = p.impact;
+      document.getElementById('modal-tools').innerHTML = p.tools.map(t =>
+        `<span class="px-2.5 py-1 rounded text-xs font-mono bg-ivory text-burgundy-700">${t}</span>`
+      ).join('');
+      const modalLink = document.getElementById('modal-link');
+      modalLink.href = p.link;
+      modalLink.target = p.link.startsWith('http') ? '_blank' : '_self';
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openEditModal() {
+      document.getElementById('input-email').value = state.email;
+      document.getElementById('input-wa').value = state.wa;
+      document.getElementById('input-ig').value = state.ig;
+      document.getElementById('input-github').value = state.github;
+      document.getElementById('input-linkedin').value = state.linkedin;
+      const modal = document.getElementById('edit-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeEditModal() {
+      const modal = document.getElementById('edit-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('edit-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      state.email = document.getElementById('input-email').value.trim() || state.email;
+      state.wa = document.getElementById('input-wa').value.trim() || state.wa;
+      state.ig = document.getElementById('input-ig').value.trim() || state.ig;
+      state.github = document.getElementById('input-github').value.trim() || state.github;
+      state.linkedin = document.getElementById('input-linkedin').value.trim() || state.linkedin;
+
+      localStorage.setItem('stesar_email', state.email);
+      localStorage.setItem('stesar_wa', state.wa);
+      localStorage.setItem('stesar_ig', state.ig);
+      localStorage.setItem('stesar_github', state.github);
+      localStorage.setItem('stesar_linkedin', state.linkedin);
+
+      renderProfile();
+      closeEditModal();
+    });
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 1600);
+      });
+    }
+
+    renderProfile();
+    renderProjects();
+  </script>
+</body>
+</html>
